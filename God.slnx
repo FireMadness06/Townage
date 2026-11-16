@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="God.vcxproj" Id="6eb779d3-4598-4391-98ed-3bc82fdfc80d" />
+</Solution>

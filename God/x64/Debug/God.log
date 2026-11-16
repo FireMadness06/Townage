@@ -1,0 +1,31 @@
+﻿  main.cpp
+G:\VisualStudioProjects\C++\God\main.cpp(81,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(81,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(81,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(85,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(85,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(85,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(89,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(89,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(89,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(93,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(93,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(93,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(108,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(108,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(108,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(112,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(112,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(112,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(116,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(116,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(116,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(120,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(120,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(120,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(184,21): warning C4018: '<': signed/unsigned mismatch
+G:\VisualStudioProjects\C++\God\main.cpp(195,61): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(196,61): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(243,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(243,23): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  God.vcxproj -> G:\VisualStudioProjects\C++\God\x64\Debug\God.exe

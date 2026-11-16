@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "God\\x64\\Debug\\structsandclasses.obj",
+            "outputs": [
+                "God\\x64\\Debug\\structsandclasses.h.obj.dt.module.json",
+                "God\\x64\\Debug\\structsandclasses.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "God\\x64\\Debug\\Source.obj",
+            "outputs": [
+                "God\\x64\\Debug\\Source.cpp.obj.dt.module.json",
+                "God\\x64\\Debug\\Source.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
