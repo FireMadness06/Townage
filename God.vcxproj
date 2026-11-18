@@ -148,7 +148,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\Libraries\C++\include\raylib.h" />
-    <ClInclude Include="structsandclasses.h" />
+    <ClInclude Include="misc.h" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="Sprites\TileAtlasBaseTiles.png" />

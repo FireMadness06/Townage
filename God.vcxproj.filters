@@ -23,7 +23,7 @@
     <ClInclude Include="..\..\Libraries\C++\include\raylib.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="structsandclasses.h">
+    <ClInclude Include="misc.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

@@ -1,31 +1,140 @@
 ﻿  main.cpp
-G:\VisualStudioProjects\C++\God\main.cpp(81,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(81,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(81,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(85,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(85,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(85,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(89,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(89,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(89,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(93,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(93,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(93,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(108,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(108,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(108,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(112,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(112,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(112,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(116,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(116,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(116,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(120,42): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(120,45): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(120,65): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(184,21): warning C4018: '<': signed/unsigned mismatch
-G:\VisualStudioProjects\C++\God\main.cpp(195,61): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(196,61): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(243,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-G:\VisualStudioProjects\C++\God\main.cpp(243,23): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(108,41): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(108,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(108,64): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(111,43): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(111,46): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(111,66): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(118,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(118,47): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(118,67): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(122,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(122,47): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(122,67): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(128,41): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(128,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(128,64): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(131,43): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(131,46): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(131,66): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(138,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(138,47): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(138,67): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(142,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(142,47): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(142,67): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(148,41): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(148,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(148,64): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(152,41): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(152,44): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(152,64): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(190,74): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(202,33): warning C4244: 'argument': conversion from 'float' to 'const unsigned __int64', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(207,49): warning C4244: 'argument': conversion from 'float' to 'const unsigned __int64', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(257,85): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(257,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(263,58): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(268,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(268,44): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(376,103): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(376,167): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(376,269): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(376,319): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(380,107): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(380,171): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(380,274): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(380,324): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(393,21): warning C4018: '<': signed/unsigned mismatch
+G:\VisualStudioProjects\C++\God\main.cpp(409,61): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(410,61): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(523,23): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(523,15): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(549,66): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(549,39): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(554,22): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\VisualStudioProjects\C++\God\main.cpp(554,14): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85):
+      the template instantiation context (the oldest one first) is
+          G:\VisualStudioProjects\C++\God\main.cpp(233,11):
+          see reference to function template instantiation 'Vector2 &std::vector<Vector2,std::allocator<Vector2>>::emplace_back<int&,int&>(int &,int &)' being compiled
+              G:\VisualStudioProjects\C++\God\main.cpp(233,23):
+              see the first reference to 'std::vector<Vector2,std::allocator<Vector2>>::emplace_back' in 'TileAreaSelect'
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(927,24):
+          see reference to function template instantiation '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_one_at_back<int&,int&>(int &,int &)' being compiled
+          with
+          [
+              _Ty=Vector2
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(847,20):
+          see reference to function template instantiation '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_back_with_unused_capacity<int&,int&>(int &,int &)' being compiled
+          with
+          [
+              _Ty=Vector2
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(862,18):
+          see reference to function template instantiation 'void std::_Construct_in_place<Vector2,int&,int&>(_Ty &,int &,int &) noexcept' being compiled
+          with
+          [
+              _Ty=Vector2
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(657,14):
+          see reference to function template instantiation '_Ty *std::construct_at<_Ty,int&,int&>(_Ty *const ,int &,int &) noexcept(<expr>)' being compiled
+          with
+          [
+              _Ty=Vector2
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(661,82): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\type_traits(1811,98): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\type_traits(1811,98):
+      the template instantiation context (the oldest one first) is
+          G:\VisualStudioProjects\C++\God\main.cpp(514,33):
+          see reference to function template instantiation 'std::jthread::jthread<void(__cdecl &)(int,int),int,unsigned __int64>(_Fn,int &&,unsigned __int64 &&)' being compiled
+          with
+          [
+              _Fn=void (__cdecl &)(int,int)
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread(359,19):
+          see reference to function template instantiation 'void std::thread::_Start<void(__cdecl &)(int,int),_Ty,unsigned __int64>(_Fn,_Ty &&,unsigned __int64 &&)' being compiled
+          with
+          [
+              _Ty=int,
+              _Fn=void (__cdecl &)(int,int)
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread(76,40):
+          see reference to function template instantiation 'unsigned int (__cdecl *std::thread::_Get_invoke<std::thread::_Start::_Tuple,0,1,2>(std::integer_sequence<size_t,0,1,2>) noexcept)(void *) noexcept' being compiled
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread(67,17):
+          see reference to function template instantiation 'unsigned int std::thread::_Invoke<std::thread::_Start::_Tuple,0,1,2>(void *) noexcept' being compiled
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread(60,14):
+          see reference to function template instantiation 'void std::invoke<void(__cdecl *)(int,int),int,unsigned __int64>(_Callable &&,_Ty1 &&,unsigned __int64 &&) noexcept(false)' being compiled
+          with
+          [
+              _Callable=void (__cdecl *)(int,int),
+              _Ty1=int
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94):
+      the template instantiation context (the oldest one first) is
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(862,18):
+          see reference to function template instantiation 'void std::_Construct_in_place<Vector2,int&,int&>(_Ty &,int &,int &) noexcept' being compiled
+          with
+          [
+              _Ty=Vector2
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(657,14):
+          see reference to function template instantiation '_Ty *std::construct_at<_Ty,int&,int&>(_Ty *const ,int &,int &) noexcept' being compiled
+          with
+          [
+              _Ty=Vector2
+          ]
+  
+G:\VisualStudioProjects\C++\God\main.cpp(89,1): warning C4715: 'generatenoise': not all control paths return a value
   God.vcxproj -> G:\VisualStudioProjects\C++\God\x64\Debug\God.exe
